@@ -1,0 +1,12 @@
+{
+  // markdownlint configuration for the ~/.claude docs tree.
+  // A config file applies to every markdown file at or below its directory,
+  // so this replaces the per-file `<!-- markdownlint-disable -->` directives.
+  //
+  // Long single-line bullets are the house style for these notes/guidelines.
+  "MD013": false,
+  // Instruction files (e.g. CLAUDE.md) open with `##` sections, no top-level title.
+  "MD041": false,
+  // Avoids false positives: dunder identifiers like __name__ / __main__ parse as __bold__.
+  "MD050": false
+}
